@@ -32,7 +32,7 @@ I work where machine learning research meets software engineering: privacy-prese
 | Project | What it is | Links |
 |---|---|---|
 | **TerraCascade**<br><sub>NASA Space Apps Challenge 2026</sub> | Interactive explorer for NASA NISAR radar data: a Python/HDF5 pipeline feeding a Next.js + Three.js interface. | [Live](https://terra-cascade-dancing-with-the-sa-r.vercel.app/) · [Code](https://github.com/Arefashaily/Dancing-with-the-SARs-NASA--PROTOTYPE) |
-| **Movie Booking Platform** | Full-stack MERN ticketing app with JWT authentication. | [Live](https://movie-booking-frontend-phi.vercel.app/) · [Code](https://github.com/Arefashaily/MERN-Movie-Booking) |
+| **Movie Booking Platform** | Full-stack MERN ticketing app with JWT authentication. | [Code](https://github.com/Arefashaily/MERN-Movie-Booking) |
 | **MiniVSFS** | Inode-based filesystem in C with CRC32 metadata checks, an independent verifier and 14 end-to-end tests. | [Code](https://github.com/Arefashaily/MiniVSFS-inode-filesystem) |
 | **BlockForgeFS** | Inode-based filesystem written from scratch in C. | [Code](https://github.com/Arefashaily/BlockForgeFS-inode-based-filesystem) |
 | **Chase & Blaze** | 3D car-combat game in Python and PyOpenGL. | [Code](https://github.com/Arefashaily/Chase-and-BLaze-Game-) |
