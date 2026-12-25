@@ -4,6 +4,7 @@
 
 I work where machine learning research meets software engineering: privacy-preserving **federated learning** and **computer vision** in PyTorch, and deployed **full-stack** web apps. Open to **Software / ML Engineer roles** and **MS/PhD positions in machine learning** (2027).
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-arefashaily.github.io-FF6A2B?style=flat&logo=githubpages&logoColor=white)](https://arefashaily.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sultana--khairum--arefa-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sultana-khairum-arefa/)
 [![Email](https://img.shields.io/badge/Email-sultana.khairum.arefa@g.bracu.ac.bd-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sultana.khairum.arefa@g.bracu.ac.bd)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23621537.svg)](https://doi.org/10.5281/zenodo.23621537)
